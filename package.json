@@ -1,5 +1,5 @@
 {
-  "name": "crunk",
+  "name": "getcrunk",
   "version": "1.0.0",
   "scripts": {
     "dev": "vite",
@@ -8,7 +8,8 @@
   },
   "dependencies": {
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "firebase": "^10.7.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.0.0",
